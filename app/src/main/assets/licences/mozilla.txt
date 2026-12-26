@@ -1,0 +1,3 @@
+Mozilla translations, https://github.com/mozilla/translations (commit 69c16b73f5e907466799d79e14b8df2241479c41), licensed under the Mozilla Public License 2.0.
+
+It is built from the original source with engine/build.sh. The only change is one line in inference/CMakeLists.txt that adds engine.cpp. The language files are downloaded from Mozilla and are under the same licence.

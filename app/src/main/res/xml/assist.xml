@@ -1,0 +1,5 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="lolz.planetofangels.fossick.AssistSessionService"
+    android:recognitionService="lolz.planetofangels.fossick.NoRecognition"
+    android:settingsActivity="lolz.planetofangels.fossick.MainActivity"
+    android:supportsAssist="true" />

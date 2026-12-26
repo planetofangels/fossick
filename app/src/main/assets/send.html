@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta name="viewport" content="width=device-width"><body style="background:#202124;color:#eee;font:16px sans-serif">Sending the picture to __NAME__…
+<form id="f" method="post" enctype="multipart/form-data" action="__URL__"></form>
+<script>
+const picture = '__IMAGE__', i = document.createElement('input');
+i.name = '__FIELD__';
+i.hidden = true;
+if (__FILE__) {
+  const b = Uint8Array.from(atob(picture), c => c.charCodeAt(0)), d = new DataTransfer();
+  d.items.add(new File([b], 'image.jpg', { type: 'image/jpeg' }));
+  i.type = 'file';
+  i.files = d.files;
+} else i.value = picture;
+f.append(i);
+f.submit();
+</script>

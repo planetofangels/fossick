@@ -1,0 +1,3 @@
+SongRec, https://github.com/marin-m/SongRec, licensed under the GNU General Public License version 3.
+
+The song fingerprint in Song.kt was rewritten in Kotlin from its algorithm.rs and signature_format.rs.

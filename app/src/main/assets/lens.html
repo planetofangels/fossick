@@ -1,0 +1,7 @@
+<!DOCTYPE html><meta name="viewport" content="width=device-width"><body style="background:#202124;color:#eee;font:16px sans-serif">Sending the picture to Google Lens…
+<form id="f" method="post" enctype="multipart/form-data"><input type="file" name="encoded_image" id="i" hidden></form>
+<script>
+const b = Uint8Array.from(atob('__IMAGE__'), c => c.charCodeAt(0)), d = new DataTransfer();
+d.items.add(new File([b], 'image.jpg', { type: 'image/jpeg' }));
+i.files = d.files; f.action = 'https://lens.google.com/v3/upload?ep=ccm&s=&st=' + Date.now(); f.submit();
+</script>

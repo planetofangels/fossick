@@ -1,0 +1,1 @@
+AndroidX, Copyright The Android Open Source Project. Kotlin, Copyright JetBrains s.r.o. and Kotlin Programming Language contributors. Material Components and Material Symbols, Copyright Google LLC. All licensed under the Apache License 2.0.

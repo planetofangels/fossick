@@ -1,0 +1,4 @@
+<resources>
+    <string name="hold_name">Hold the bar to open Fossick</string>
+    <string name="hold_description">Hold the bar at the bottom of the screen to open Fossick. This only adds a small touch area over the bar. It can\'t read your screen or what you type.</string>
+</resources>

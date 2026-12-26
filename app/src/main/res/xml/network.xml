@@ -1,0 +1,6 @@
+<network-security-config>
+    <!-- Startpage has no https inside Tor, where the connection is encrypted anyway -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">startpagel6srwcjlue4zgq3zevrujfaow726kjytqbbjyrswwmjzcqd.onion</domain>
+    </domain-config>
+</network-security-config>
